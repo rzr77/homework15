@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WebStart — обучение HTML, CSS и основам frontend-разработки для начинающих">
+    <title>WebStart — обучение веб-разработке</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="top">
+    <div class="logo">WebStart</div>
+
+    <nav>
+        <a href="#top">Главная</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О нас</a>
+        <a href="#advantages">Преимущества</a>
+        <a href="#application">Оставить заявку</a>
+    </nav>
+
+    <button>Войти</button>
+</header>
+
+    <main>
+
+        <section class="intro">
+    <h1>Начни путь в веб-разработке</h1>
+    <p>Наш сервис помогает новичкам освоить HTML, CSS и frontend-разработку.</p>
+        </section>
+
+        <section class="advantages" id="advantages">
+            <h2>Преимущества нашего сервиса</h2>
+            <article>
+                <h3>Обучение с нуля</h3>
+                <p>Материалы для начинающих</p>
+            </article>
+            <article>
+                <h3>Практика</h3>
+                <p>Задания для закрепления знаний</p>
+            </article>
+            <article>
+                <h3>Первые проекты</h3>
+                <p>Создание собственных веб-страниц</p>
+            </article>
+        </section>
+
+        <section class="filters" aria-label="Примеры фильтров">
+    <span>Категория (демо)</span>
+    <span>Уровень (демо)</span>
+    <span>Формат (демо)</span>
+</section>
+
+        <section class="catalog" id="catalog" aria-label="Учебные ресурсы">
+<article class="card">
+    <img src="images/mdn.png" alt="MDN Web Docs">
+    <h2>MDN Web Docs</h2>
+    <span class="category">Документация и веб-разработка</span>
+    <p>Официальная документация Mozilla по HTML, CSS и JavaScript. Помогает изучать веб-разработку и находить информацию о возможностях браузеров</p>
+    <a href="https://developer.mozilla.org/ru/">Перейти к ресурсу</a>
+</article>
+
+<article class="card"> 
+    <img src="images/freeCodeCamp.png" alt="freeCodeCamp">
+    <h2>freeCodeCamp</h2> 
+    <span class="category">Интерактивное обучение</span>
+    <p>Бесплатная платформа с интерактивными уроками и практическими заданиями по HTML, CSS, JavaScript и другим технологиям</p>
+    <a href="https://www.freecodecamp.org/">Перейти к ресурсу</a>
+</article>
+
+<article class="card"> 
+    <img src="images/odinproject.png" alt="The Odin Project">
+    <h2>The Odin Project</h2>
+    <span class="category">Веб-разработка</span>
+    <p>Бесплатная программа обучения веб-разработке. Содержит практические проекты, уроки и задания для начинающих разработчиков</p>
+    <a href="https://www.theodinproject.com/">Перейти к ресурсу</a>
+</article>
+
+<article class="card"> 
+    <img src="images/w3schools.png" alt="W3Schools">
+    <h2>W3Schools</h2>
+    <span class="category">Обучающие материалы</span>
+    <p>Образовательный ресурс с уроками, примерами и практическими заданиями по HTML, CSS, JavaScript и другим языкам программирования</p>
+    <a href="https://www.w3schools.com/">Перейти к ресурсу</a>
+</article>
+
+<article class="card"> 
+    <img src="images/JavaScriptinfo.png" alt="JavaScript.info">
+    <h2>JavaScript.info</h2>
+    <span class="category">JavaScript</span>
+    <p>Подробный учебник JavaScript от основ языка до продвинутых тем. Содержит объяснения, примеры кода и практические задания</p>
+    <a href="https://javascript.info/">Перейти к ресурсу</a>
+</article>
+
+<article class="card"> 
+    <img src="images/flexboxfroggy.png" alt="Flexbox Froggy">
+    <h2>Flexbox Froggy</h2>
+    <span class="category">CSS и вёрстка</span>
+    <p>Интерактивная игра, которая помогает изучить CSS Flexbox с помощью практических заданий</p>
+    <a href="https://flexboxfroggy.com/">Перейти к ресурсу</a>
+</article>
+
+<article class="card"> 
+    <img src="images/cssgridgarden.png" alt="CSS Grid Garden">
+    <h2>CSS Grid Garden</h2>
+    <span class="category">CSS и вёрстка</span>
+    <p>Интерактивная игра для изучения CSS Grid. Помогает разобраться с колонками, строками и размещением элементов</p>
+    <a href="https://cssgridgarden.com/">Перейти к ресурсу</a>
+</article>
+
+<article class="card"> 
+    <img src="images/roadmapsh.png" alt="roadmap.sh">
+    <h2>roadmap.sh</h2>
+    <span class="category">IT и карьера</span>
+    <p>Платформа с дорожными картами обучения для разработчиков. Помогает понять, какие технологии и навыки изучать для выбранного направления</p>
+    <a href="https://roadmap.sh/">Перейти к ресурсу</a>
+</article>
+    </section>
+
+    <section class="application" id="application">
+        <h2>Оставьте свою заявку на обучение</h2>
+        <form>
+            <label for="name">Ваше ФИО</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <label for="course">Выберите курс</label>
+            <select id="course" name="course" required>
+                <option value="" selected disabled>Выберите курс</option>
+                <option value="html">HTML и CSS</option>
+                <option value="javascript">JavaScript</option>
+                <option value="frontend">Frontend-разработка</option>
+            </select>
+
+            <label for="story">Расскажите о себе:</label>
+            <textarea id="story" name="story" rows="5" cols="33" placeholder="Напишите о себе и своих целях"></textarea>
+
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+    </main>
+
+    <footer id="about">
+    <p>WebStart - обучение веб-разработке </p>
+</footer>
+
+</body>
+</html>
